@@ -82,3 +82,10 @@ document.addEventListener("click",e=>{
     document.body.classList.remove("menu-open");
   }
 });
+
+/* Device viewport resilience: handles mobile browser URL bars and rotation. */
+const syncViewportHeight=()=>{const h=(window.visualViewport?.height||window.innerHeight)*0.01;document.documentElement.style.setProperty('--vh',`${h}px`)};
+syncViewportHeight();
+window.addEventListener('resize',syncViewportHeight,{passive:true});
+window.visualViewport?.addEventListener('resize',syncViewportHeight,{passive:true});
+window.addEventListener('orientationchange',()=>{nav?.classList.remove('open');navToggle?.setAttribute('aria-expanded','false');document.body.classList.remove('menu-open');setTimeout(syncViewportHeight,250)},{passive:true});
