@@ -246,3 +246,42 @@ button{touch-action:manipulation}
 @media (pointer:coarse){.nav a,.thumb,.mobile-bottom-nav a,.float-action{touch-action:manipulation}.nav a{min-height:44px;display:flex;align-items:center}}
 h1,h2,h3,p,a,span,label{overflow-wrap:anywhere}input,select,textarea{min-width:0;max-width:100%}
 @supports (height:100svh){.hero{min-height:clamp(620px,calc(100svh - 55px),900px)}}
+
+/* =========================================================
+   PA NYANG SIGNATURE COLOR — GREEN + SUBTLE YELLOW LIGHT
+   Yellow is intentionally restrained: highlight, not identity.
+   ========================================================= */
+:root{
+  --pn-deep:#07120d;
+  --pn-green:#73c84b;
+  --pn-electric:#9ee44f;
+  --pn-yellow-green:#c4ed55;
+  --pn-soft:#d7f27a;
+  --pn-glow:rgba(158,228,79,.22);
+}
+body{
+  background:
+    radial-gradient(circle at 82% 12%,rgba(117,200,75,.10),transparent 25rem),
+    radial-gradient(circle at 10% 55%,rgba(56,139,73,.075),transparent 30rem),
+    #07100d;
+}
+.eyebrow i,.ticker b,.hero h1 em,.contact-direct a,.service-card a,.text-link{color:var(--pn-electric)}
+.eyebrow i{background:linear-gradient(90deg,var(--pn-green),var(--pn-yellow-green))}
+.btn-primary{background:linear-gradient(135deg,var(--pn-green) 0%,var(--pn-electric) 68%,var(--pn-yellow-green) 100%);box-shadow:0 10px 32px rgba(112,198,73,.14)}
+.btn-primary:hover{box-shadow:0 14px 38px rgba(142,219,72,.22)}
+.float-action{background:linear-gradient(135deg,var(--pn-green),var(--pn-electric))}
+.float-wa{background:linear-gradient(135deg,#9fe052,#c4ed55)}
+.pulse,.ring,.float-call .ring-one,.float-call .ring-two{border-color:var(--pn-electric)}
+.pulse{background:var(--pn-electric);box-shadow:0 0 0 5px rgba(158,228,79,.16)}
+.mobile-bottom-nav .mobile-book{background:linear-gradient(135deg,var(--pn-green),var(--pn-electric));box-shadow:0 8px 25px rgba(125,205,69,.18)}
+.scroll-progress{background:linear-gradient(90deg,#5eae46 0%,#83cf4c 68%,#c4ed55 100%);box-shadow:0 0 16px rgba(158,228,79,.48)}
+.hero-copy::before{background:radial-gradient(circle,rgba(132,211,75,.14),transparent 70%)}
+.hero-frame::after{background:linear-gradient(120deg,transparent 25%,rgba(196,237,85,.055) 48%,rgba(255,255,255,.065) 51%,transparent 75%)}
+.service-card:hover .icon{color:var(--pn-yellow-green)}
+.life-heading b,.life-track figcaption{color:var(--pn-soft)}
+.booking-form::before{background:radial-gradient(circle,rgba(164,226,76,.12),transparent 70%)}
+.submit::after{background:linear-gradient(100deg,transparent,rgba(213,242,122,.20),transparent)}
+.nav a:hover,.header-call:hover,.footer-whatsapp,.footer-bottom a,.contact-direct a{color:var(--pn-electric)}
+.header-call:hover{border-color:rgba(158,228,79,.62)}
+.hero-frame:hover,.gallery-main:hover{border-color:rgba(158,228,79,.28)}
+.brand-mark img,.footer-brand img{filter:none}
